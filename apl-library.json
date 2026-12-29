@@ -1,0 +1,20 @@
+{
+  "name": "npysearch",
+  "package": "npysearch-win",
+  "version": "1.0.0",
+  "title": "مكتبة npysearch للغة APL",
+  "description": "مكتبة npysearch للغة APL. كلمات عربية للغة APL تلف حزمة npysearch.",
+  "entry": "npysearch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "npysearch-win"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "npysearch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-npysearch"
+}
