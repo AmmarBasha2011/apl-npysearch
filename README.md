@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة npysearch للغة APL
 
 مكتبة npysearch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `npysearch`.
